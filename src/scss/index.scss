@@ -1,0 +1,59 @@
+@use "partials/reset";
+@use "partials/globals";
+@use "partials/vars";
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.page-header {
+  padding-top: 3rem;
+  background-image: url('../img/header_bg.svg');
+  background-repeat: no-repeat;
+  background-size: 6.3rem;
+  background-position: top right;
+  &__content {
+	&-text {
+	  font-weight: bold;
+	  text-align: center;
+	  p {
+		margin-top: 0;
+		font-size: 2em;
+		line-height: 1.7;
+	  }
+	}
+	&-cta {
+	  display: inline-block;
+	  width: 100%;
+	  margin: 1rem 0 2.5rem 0;
+	  padding: 1rem;
+	  background-color: vars.$main-color;
+	  color: #fff;
+	  text-decoration: none;
+	}
+  }
+}
+.navbar {
+  display: flex;
+  flex-direction: column;
+  .logo {
+	text-align: center;
+	margin-bottom: 1rem;
+	img {
+	  width: 9.5rem;
+	}
+  }
+  .main-nav {
+	&__list {
+	  padding: 0;
+	  list-style: none;
+	  text-align: center;
+	}
+	&__item {
+	  padding: .3rem 0;
+	}
+	&__link {
+	  text-decoration: none;
+	}
+  }
+}
