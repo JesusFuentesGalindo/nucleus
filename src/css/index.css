@@ -431,3 +431,17 @@ body {
 .secure__img {
   width: 100%;
 }
+
+.comissions__text {
+  font-weight: bold;
+  font-size: 1.5em;
+  text-align: center;
+}
+.comissions .card__title {
+  font-size: 4em;
+  font-weight: bold;
+}
+.comissions__img {
+  display: block;
+  width: 100%;
+}
