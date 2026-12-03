@@ -153,3 +153,120 @@
 	color: #fff;
   }
 }
+@media only screen and (min-width: 800px) {
+  .page-header {
+	background-size: 30rem;
+	&__content {
+	  display: flex;
+	  justify-content: space-around;
+	  align-items: center;
+	  gap: 1.5rem;
+	  &-text {
+		font-size: 1.3em;
+		text-align: left;
+	  }
+	  &-cta {
+		width: 13rem;
+		font-size: .7em;
+		text-align: center;
+	  }
+	  &-img {
+		width: 15rem;
+	  }
+	}
+  }
+  .navbar {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	.main-nav {
+	  &__list {
+		display: flex;
+		justify-content: space-around;
+		gap: .5rem;
+	  }
+	  &__link {
+		color: #fff;
+	  }
+	}
+  }
+  .features {
+	.container {
+	  display: flex;
+	  flex-direction: row-reverse;
+	  gap: 3rem;
+	}
+	&__img {
+	  width: 15rem;
+	}
+  }
+  .secure {
+	.container {
+	  display: flex;
+	  align-items: center;
+	  gap: 3rem;
+	}
+	&__img {
+	  width: 20rem;
+	  height: 20rem;
+	}
+  }
+  .comissions {
+	.container {
+	  display: flex;
+	  align-items: end;
+	  gap: 3rem;
+	}
+	&__img {
+	  width: 20rem;
+	}
+  }
+  .testimonials {
+	&__list {
+	  display: grid;
+	  grid-template-columns: repeat(2, 1fr);
+	  gap: 3rem;
+	  .card {
+		margin: 0;
+	  }
+	}
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .page-header {
+	background-size: 67rem;
+	height: 60rem;
+	&__content {
+	  justify-content: center;
+	  gap: 5rem;
+	  &-img {
+		width: 20rem;
+		margin: 0 7rem;
+	  }
+	}
+  }
+  .features {
+	.container {
+	  align-items: center;
+	}
+	&__img {
+	  width: 23rem;
+	}
+  }
+  .secure {
+	clip-path: polygon(0 0, 100% 7%, 100% 93%, 0 100%);
+	&__img {
+	  width: 33rem;
+	  height: 33rem;
+	}
+  }
+  .comissions {
+	.container {
+	  align-items: center;
+	}
+	&__img {
+	  width: 33rem;
+	}
+  }
+}
