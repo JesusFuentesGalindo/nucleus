@@ -324,6 +324,7 @@ body {
 
 .container {
   width: 90%;
+  max-width: 75rem;
   margin: 0 auto;
 }
 
@@ -352,6 +353,9 @@ body {
   color: #fff;
   text-decoration: none;
 }
+.page-header__content-img {
+  width: 100%;
+}
 
 .navbar {
   display: flex;
@@ -374,4 +378,21 @@ body {
 }
 .navbar .main-nav__link {
   text-decoration: none;
+}
+
+.section-title {
+  margin: 3rem 0;
+  font-size: 3em;
+  font-weight: bold;
+  text-align: center;
+}
+.section-title_white {
+  color: #fff;
+}
+
+.features {
+  padding-top: 3rem;
+}
+.features__img {
+  width: 100%;
 }
