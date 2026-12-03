@@ -143,3 +143,13 @@
 	text-align: right;
   }
 }
+.page-footer {
+  padding: vars.$separator;
+  background-color: #5A30A0;
+  .logo img {
+	width: 13rem;
+  }
+  .main-nav__link {
+	color: #fff;
+  }
+}

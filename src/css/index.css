@@ -465,3 +465,14 @@ body {
   color: #6834a6;
   text-align: right;
 }
+
+.page-footer {
+  padding: 3rem;
+  background-color: #5A30A0;
+}
+.page-footer .logo img {
+  width: 13rem;
+}
+.page-footer .main-nav__link {
+  color: #fff;
+}
