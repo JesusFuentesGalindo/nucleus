@@ -396,3 +396,38 @@ body {
 .features__img {
   width: 100%;
 }
+
+.card {
+  margin: 3rem 0;
+  padding: 1rem;
+  background-color: #fff;
+  transition: transform 0.5s ease;
+}
+.card:hover {
+  transform: scale(1.1);
+}
+.card_shadow {
+  box-shadow: 0 0 20px #b6b3b3;
+}
+.card__title {
+  margin: 1rem 0;
+  font-size: 2em;
+  font-weight: bold;
+  color: #6834a6;
+  text-align: center;
+}
+.card__description {
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 2;
+}
+
+.secure {
+  margin: 7rem 0;
+  padding: 10rem 0;
+  background-color: #6834a6;
+  clip-path: polygon(0 0, 100% 5%, 100% 95%, 0 100%);
+}
+.secure__img {
+  width: 100%;
+}
