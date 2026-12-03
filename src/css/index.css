@@ -445,3 +445,23 @@ body {
   display: block;
   width: 100%;
 }
+
+.testimonials {
+  padding: 3rem 0;
+  background-color: #6834a6;
+}
+.testimonials .card__description::before {
+  display: inline-block;
+  content: "";
+  width: 2rem;
+  height: 2rem;
+  margin-right: 1rem;
+  background-image: url("../img/comilla.png");
+  background-size: 2rem;
+  background-repeat: no-repeat;
+}
+.testimonials .card__footer {
+  font-weight: bold;
+  color: #6834a6;
+  text-align: right;
+}

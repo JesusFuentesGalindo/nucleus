@@ -124,3 +124,22 @@
 	width: 100%;
   }
 }
+.testimonials {
+  padding: vars.$separator 0;
+  background-color: vars.$main-color;
+  .card__description::before {
+	display: inline-block;
+	content: "";
+	width: 2rem;
+	height: 2rem;
+	margin-right: 1rem;
+	background-image: url('../img/comilla.png');
+	background-size: 2rem;
+	background-repeat: no-repeat;
+  }
+  .card__footer {
+	font-weight: bold;
+	color: vars.$main-color;
+	text-align: right;
+  }
+}
